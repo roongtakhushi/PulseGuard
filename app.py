@@ -148,6 +148,31 @@ div.stButton > button[kind="primary"] {
 div.stButton > button[kind="primary"]:hover {
     background-color: #1D4ED8;
 }
+
+/* Force light-mode styling on all bordered containers, labels, and inputs */
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background-color: #FFFFFF !important;
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 12px !important;
+}
+
+label, .stNumberInput label, .stSelectbox label, [data-testid="stWidgetLabel"] p {
+    color: #334155 !important;
+    font-weight: 500 !important;
+}
+
+div.stButton > button[kind="secondary"] {
+    background-color: #FFFFFF !important;
+    color: #0F172A !important;
+    border: 1px solid #CBD5E1 !important;
+    border-radius: 8px;
+    font-weight: 500;
+}
+div.stButton > button[kind="secondary"]:hover {
+    background-color: #EFF6FF !important;
+    border-color: #2563EB !important;
+    color: #2563EB !important;
+}
 </style>
 """
 st.markdown(CUSTOM_CSS, unsafe_allow_html=True)
