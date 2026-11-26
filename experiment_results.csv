@@ -1,0 +1,11 @@
+Experiment,Model,Accuracy,Accuracy_Std,Precision,Recall,F1_Score,ROC_AUC,OOF_Specificity
+Original,Logistic Regression,0.8449,0.0449,0.8809,0.7606,0.8139,0.8998,0.9152
+Original,Random Forest,0.8317,0.0522,0.8515,0.7606,0.8018,0.9135,0.8909
+Original,Gaussian Naive Bayes,0.8084,0.0697,0.8009,0.7672,0.7778,0.8877,0.8424
+Original,K-Nearest Neighbors,0.7984,0.0676,0.8334,0.6944,0.7528,0.893,0.8848
+Original,Decision Tree,0.7822,0.0541,0.8094,0.7019,0.7463,0.8087,0.8485
+SMOTENC Augmented,Logistic Regression,0.8483,0.0559,0.8816,0.7683,0.8184,0.8979,0.9152
+SMOTENC Augmented,Random Forest,0.8482,0.0634,0.858,0.7968,0.8243,0.9213,0.8909
+SMOTENC Augmented,Gaussian Naive Bayes,0.8151,0.0504,0.8021,0.7894,0.7913,0.8911,0.8364
+SMOTENC Augmented,K-Nearest Neighbors,0.8317,0.0512,0.8458,0.768,0.8033,0.8906,0.8848
+SMOTENC Augmented,Decision Tree,0.7952,0.0615,0.818,0.7093,0.757,0.8447,0.8667

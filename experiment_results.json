@@ -1,0 +1,313 @@
+{
+  "dataset": "heart.csv",
+  "records": 303,
+  "target_mapping": {
+    "0": "No heart disease",
+    "1": "Heart disease"
+  },
+  "class_distribution": {
+    "no_disease": 165,
+    "heart_disease": 138
+  },
+  "cv_strategy": "Nested Stratified 5-Fold Outer CV + 3-Fold Inner RandomizedSearchCV (random_state=42)",
+  "best_original_model": "Logistic Regression",
+  "best_augmented_model": "Random Forest",
+  "winning_approach": "Experiment B (In-Fold SMOTENC)",
+  "winning_model": "Random Forest",
+  "augmentation_helped": true,
+  "experiment_a_original": {
+    "Logistic Regression": {
+      "short": "LR",
+      "accuracy_mean": 0.8448633879781422,
+      "accuracy_std": 0.04486215662267885,
+      "precision_mean": 0.8808915239350021,
+      "precision_std": 0.021971302498224786,
+      "recall_mean": 0.7605820105820105,
+      "recall_std": 0.09562677887287917,
+      "f1_mean": 0.8138596165739023,
+      "f1_std": 0.0635933886826568,
+      "roc_auc_mean": 0.8997755331088664,
+      "roc_auc_std": 0.056504498631978976,
+      "oof_specificity": 0.9151515151515152,
+      "oof_cm": [
+        [
+          151,
+          14
+        ],
+        [
+          33,
+          105
+        ]
+      ],
+      "best_params": {
+        "solver": "lbfgs",
+        "class_weight": null,
+        "C": 0.01
+      }
+    },
+    "Random Forest": {
+      "short": "RF",
+      "accuracy_mean": 0.8316939890710383,
+      "accuracy_std": 0.05223683596431354,
+      "precision_mean": 0.8514790764790764,
+      "precision_std": 0.04082757045039358,
+      "recall_mean": 0.7605820105820105,
+      "recall_std": 0.09562677887287917,
+      "f1_mean": 0.8017819491432938,
+      "f1_std": 0.06941479515084087,
+      "roc_auc_mean": 0.9134920634920635,
+      "roc_auc_std": 0.04631877154006959,
+      "oof_specificity": 0.8909090909090909,
+      "oof_cm": [
+        [
+          147,
+          18
+        ],
+        [
+          33,
+          105
+        ]
+      ],
+      "best_params": {
+        "n_estimators": 200,
+        "min_samples_split": 5,
+        "min_samples_leaf": 4,
+        "max_features": "sqrt",
+        "max_depth": 6
+      }
+    },
+    "Gaussian Naive Bayes": {
+      "short": "NB",
+      "accuracy_mean": 0.8084153005464481,
+      "accuracy_std": 0.06973272838905646,
+      "precision_mean": 0.800871212121212,
+      "precision_std": 0.051595803621336256,
+      "recall_mean": 0.7671957671957672,
+      "recall_std": 0.14966391994625985,
+      "f1_mean": 0.7778219168945508,
+      "f1_std": 0.09400259760455594,
+      "roc_auc_mean": 0.8877184543851211,
+      "roc_auc_std": 0.053948536158042716,
+      "oof_specificity": 0.8424242424242424,
+      "oof_cm": [
+        [
+          139,
+          26
+        ],
+        [
+          32,
+          106
+        ]
+      ],
+      "best_params": {
+        "var_smoothing": 1e-06
+      }
+    },
+    "K-Nearest Neighbors": {
+      "short": "KNN",
+      "accuracy_mean": 0.798415300546448,
+      "accuracy_std": 0.06763570559184595,
+      "precision_mean": 0.833422969187675,
+      "precision_std": 0.06351413814095026,
+      "recall_mean": 0.6944444444444444,
+      "recall_std": 0.12875745898840157,
+      "f1_mean": 0.7527615162703161,
+      "f1_std": 0.09251217324639618,
+      "roc_auc_mean": 0.8930094596761263,
+      "roc_auc_std": 0.06907828907064932,
+      "oof_specificity": 0.8848484848484849,
+      "oof_cm": [
+        [
+          146,
+          19
+        ],
+        [
+          42,
+          96
+        ]
+      ],
+      "best_params": {
+        "weights": "distance",
+        "n_neighbors": 11,
+        "metric": "manhattan"
+      }
+    },
+    "Decision Tree": {
+      "short": "DT",
+      "accuracy_mean": 0.7822404371584699,
+      "accuracy_std": 0.05408345547274207,
+      "precision_mean": 0.8093544448383158,
+      "precision_std": 0.09746389031594851,
+      "recall_mean": 0.701851851851852,
+      "recall_std": 0.07428447066294976,
+      "f1_mean": 0.7462617702448211,
+      "f1_std": 0.05597959225789814,
+      "roc_auc_mean": 0.8087421837421835,
+      "roc_auc_std": 0.05612191047736134,
+      "oof_specificity": 0.8484848484848485,
+      "oof_cm": [
+        [
+          140,
+          25
+        ],
+        [
+          41,
+          97
+        ]
+      ],
+      "best_params": {
+        "min_samples_leaf": 6,
+        "max_depth": 4,
+        "criterion": "gini"
+      }
+    }
+  },
+  "experiment_b_augmented": {
+    "Logistic Regression": {
+      "short": "LR",
+      "accuracy_mean": 0.8483060109289617,
+      "accuracy_std": 0.055921266365230565,
+      "precision_mean": 0.8816311844077962,
+      "precision_std": 0.04580821126373263,
+      "recall_mean": 0.7682539682539682,
+      "recall_std": 0.10702815729996691,
+      "f1_mean": 0.8183568354849386,
+      "f1_std": 0.0772857151331086,
+      "roc_auc_mean": 0.8978515311848645,
+      "roc_auc_std": 0.05119527539315454,
+      "oof_specificity": 0.9151515151515152,
+      "oof_cm": [
+        [
+          151,
+          14
+        ],
+        [
+          32,
+          106
+        ]
+      ],
+      "best_params": {
+        "solver": "liblinear",
+        "class_weight": null,
+        "C": 0.01
+      }
+    },
+    "Random Forest": {
+      "short": "RF",
+      "accuracy_mean": 0.8481967213114754,
+      "accuracy_std": 0.06336738877974407,
+      "precision_mean": 0.8579720279720279,
+      "precision_std": 0.058115380302868856,
+      "recall_mean": 0.7968253968253969,
+      "recall_std": 0.10566324352605261,
+      "f1_mean": 0.8243418473551385,
+      "f1_std": 0.07703449570352643,
+      "roc_auc_mean": 0.9213403880070548,
+      "roc_auc_std": 0.053600811838001625,
+      "oof_specificity": 0.8909090909090909,
+      "oof_cm": [
+        [
+          147,
+          18
+        ],
+        [
+          28,
+          110
+        ]
+      ],
+      "best_params": {
+        "n_estimators": 100,
+        "min_samples_split": 10,
+        "min_samples_leaf": 1,
+        "max_features": "log2",
+        "max_depth": 3
+      }
+    },
+    "Gaussian Naive Bayes": {
+      "short": "NB",
+      "accuracy_mean": 0.8151366120218579,
+      "accuracy_std": 0.050381683906731346,
+      "precision_mean": 0.802094861660079,
+      "precision_std": 0.04096768826554494,
+      "recall_mean": 0.7894179894179894,
+      "recall_std": 0.11907524664723375,
+      "f1_mean": 0.791293694434452,
+      "f1_std": 0.06836838132328044,
+      "roc_auc_mean": 0.8911335578002244,
+      "roc_auc_std": 0.05090342236620248,
+      "oof_specificity": 0.8363636363636363,
+      "oof_cm": [
+        [
+          138,
+          27
+        ],
+        [
+          29,
+          109
+        ]
+      ],
+      "best_params": {
+        "var_smoothing": 1e-06
+      }
+    },
+    "K-Nearest Neighbors": {
+      "short": "KNN",
+      "accuracy_mean": 0.8316939890710383,
+      "accuracy_std": 0.05116225093222042,
+      "precision_mean": 0.8457953680502406,
+      "precision_std": 0.03926668369826249,
+      "recall_mean": 0.767989417989418,
+      "recall_std": 0.09503432050501609,
+      "f1_mean": 0.8033474284000599,
+      "f1_std": 0.06789774119086121,
+      "roc_auc_mean": 0.8906084656084656,
+      "roc_auc_std": 0.060845391604908414,
+      "oof_specificity": 0.8848484848484849,
+      "oof_cm": [
+        [
+          146,
+          19
+        ],
+        [
+          32,
+          106
+        ]
+      ],
+      "best_params": {
+        "weights": "distance",
+        "n_neighbors": 11,
+        "metric": "manhattan"
+      }
+    },
+    "Decision Tree": {
+      "short": "DT",
+      "accuracy_mean": 0.7952459016393443,
+      "accuracy_std": 0.06151452307638172,
+      "precision_mean": 0.8180434782608696,
+      "precision_std": 0.07607674189543683,
+      "recall_mean": 0.7092592592592593,
+      "recall_std": 0.09923068484588216,
+      "f1_mean": 0.7570473126775401,
+      "f1_std": 0.07944420150830313,
+      "roc_auc_mean": 0.8446608946608947,
+      "roc_auc_std": 0.05881832002578033,
+      "oof_specificity": 0.8666666666666667,
+      "oof_cm": [
+        [
+          143,
+          22
+        ],
+        [
+          40,
+          98
+        ]
+      ],
+      "best_params": {
+        "min_samples_leaf": 4,
+        "max_depth": 4,
+        "criterion": "gini"
+      }
+    }
+  },
+  "elapsed_seconds": 46.89
+}
